@@ -43,7 +43,7 @@ export default function About() {
 
         <div className="space-y-6">
           <p className="text-lg leading-8 text-gray-300">
-            I am studying MSc Applied Research in Computer Science at Hof University and working as a Research Assistant on applied software systems. My strongest overlap is Python backend engineering, structured data workflows, AI-assisted review, and security-aware automation.
+            I am studying MSc Applied Research in Computer Science at Hof University, where I previously worked as a Research Assistant on applied software systems. My strongest overlap is Python backend engineering, structured data workflows, AI-assisted review, and security-aware automation.
           </p>
           <p className="text-lg leading-8 text-gray-300">
             The work I like most has a clear review loop: build a service, validate the data, document the assumptions, and make the output easy for another person to trust. That shows up in my FastAPI/PostgreSQL work, my MISP phishing-reporting workflow, and my LangGraph-based review system for evidence mapping and coverage scoring.

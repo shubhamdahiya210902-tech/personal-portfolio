@@ -39,7 +39,7 @@ export default function Hero() {
         </h1>
 
         <p className="mb-7 max-w-2xl break-words text-lg leading-8 text-gray-300 sm:text-xl">
-          MSc Applied Research in Computer Science student and Research Assistant in Germany, building Python/FastAPI services, LLM-assisted review workflows, PostgreSQL-backed data systems, and secure integrations for applied research teams.
+          MSc Applied Research in Computer Science student and former Research Assistant in Germany, building Python/FastAPI services, LLM-assisted review workflows, PostgreSQL-backed data systems, and secure integrations for applied research teams.
         </p>
 
         <div className="motion-card mb-7 rounded-lg border border-white/10 bg-surface/75 p-4">

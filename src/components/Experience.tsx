@@ -4,7 +4,7 @@ const timeline = [
   {
     title: 'Research Assistant',
     org: 'Hof University of Applied Sciences',
-    period: 'Oct 2024 - Present',
+    period: 'Oct 2023 - Sep 2024',
     icon: <BriefcaseBusiness className="h-5 w-5" />,
     bullets: [
       'Built Python REST services, SQL-backed workflows, and automation pipelines for 5+ applied research projects.',

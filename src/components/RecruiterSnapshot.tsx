@@ -1,7 +1,7 @@
 import { BriefcaseBusiness, CheckCircle2, ClipboardCheck, MessageSquareText, Target } from 'lucide-react';
 
 const shortlistReasons = [
-  'Research Assistant building Python REST services and SQL-backed workflows for 5+ applied research projects.',
+  'Former Research Assistant who built Python REST services and SQL-backed workflows for 5+ applied research projects.',
   'FastAPI/PostgreSQL/AWS project serving 10GB+ historical flight and weather data with sub-second response targets.',
   'LLM review workflow using LangGraph, LangChain Core, LiteLLM, scoring rubrics, and human approval gates.',
   'Security automation experience through MISP-connected Thunderbird and Outlook phishing-reporting workflows.',
