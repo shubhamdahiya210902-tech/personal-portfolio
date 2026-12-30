@@ -59,7 +59,7 @@ export default function Contact() {
               </a>
               <div className="motion-card inline-flex items-center justify-center gap-2 rounded-lg border border-white/10 px-5 py-3 text-sm font-semibold text-gray-300">
                 <CalendarCheck className="h-4 w-4 text-secondary" />
-                MSc expected Mar 2027
+                MSc expected Sep 2027
               </div>
             </div>
           </div>

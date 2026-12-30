@@ -15,7 +15,7 @@ const timeline = [
   {
     title: 'MSc Applied Research in Computer Science',
     org: 'Hof University of Applied Sciences',
-    period: 'Expected Mar 2027',
+    period: 'Expected Sep 2027',
     icon: <GraduationCap className="h-5 w-5" />,
     bullets: [
       'Focus areas include generative AI, multi-agent systems, intelligent automation, machine learning, cloud, and applied research.',
